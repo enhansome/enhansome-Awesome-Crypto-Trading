@@ -17,11 +17,11 @@
                 "id": 91629816,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T09:04:16Z",
+                "last_commit": "2026-11-28T14:09:38Z",
                 "open_issues": 27,
                 "owner": "freqtrade",
                 "repo": "freqtrade",
-                "stars": 57333,
+                "stars": 57359,
                 "topics": [
                   "algorithmic-trading",
                   "bitcoin",
@@ -284,7 +284,7 @@
                     "open_issues": 116,
                     "owner": "michaelgrosner",
                     "repo": "tribeca",
-                    "stars": 4115,
+                    "stars": 4114,
                     "topics": [
                       "bitcoin",
                       "cryptocurrency",
@@ -379,7 +379,7 @@
                     "open_issues": 10,
                     "owner": "sky-ecosystem",
                     "repo": "market-maker-keeper",
-                    "stars": 493,
+                    "stars": 492,
                     "topics": [
                       "dai",
                       "ethereum",
@@ -480,7 +480,7 @@
                     "open_issues": 8,
                     "owner": "wardbradt",
                     "repo": "peregrine",
-                    "stars": 1249,
+                    "stars": 1248,
                     "topics": [
                       "algorithmic-trading",
                       "algotrading",
@@ -512,7 +512,7 @@
                     "open_issues": 18,
                     "owner": "bmino",
                     "repo": "binance-triangle-arbitrage",
-                    "stars": 1173,
+                    "stars": 1172,
                     "topics": [
                       "arbitrage",
                       "arbitrage-bot",
@@ -556,7 +556,7 @@
                 "open_issues": 64,
                 "owner": "mementum",
                 "repo": "backtrader",
-                "stars": 23823,
+                "stars": 23829,
                 "topics": [
                   "backtesting",
                   "metaclass",
@@ -579,10 +579,10 @@
                 "language": "C#",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T22:02:11Z",
-                "open_issues": 343,
+                "open_issues": 344,
                 "owner": "QuantConnect",
                 "repo": "Lean",
-                "stars": 22756,
+                "stars": 22768,
                 "topics": [
                   "algorithm",
                   "algorithmic-trading-engine",
@@ -645,7 +645,7 @@
                 "open_issues": 136,
                 "owner": "scrtlabs",
                 "repo": "catalyst",
-                "stars": 2560,
+                "stars": 2559,
                 "topics": [
                   "algorithmic-trading",
                   "cryptocurrencies",
@@ -677,10 +677,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-27T08:37:19Z",
-                    "open_issues": 811,
+                    "open_issues": 818,
                     "owner": "ccxt",
                     "repo": "ccxt",
-                    "stars": 45007,
+                    "stars": 45019,
                     "topics": [
                       "altcoin",
                       "api",
@@ -729,11 +729,11 @@
                 "id": 43425480,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-27T01:02:34Z",
-                "open_issues": 358,
+                "last_commit": "2026-11-28T01:02:26Z",
+                "open_issues": 367,
                 "owner": "wilsonfreitas",
                 "repo": "awesome-quant",
-                "stars": 30960,
+                "stars": 30965,
                 "topics": [
                   "algorithmic-trading-engine",
                   "algorithmic-trading-library",
@@ -775,7 +775,7 @@
                 "open_issues": 1,
                 "owner": "je-suis-tm",
                 "repo": "quant-trading",
-                "stars": 11356,
+                "stars": 11358,
                 "topics": [
                   "algorithmic-trading",
                   "bollinger-bands",
@@ -859,7 +859,7 @@
                 "open_issues": 27,
                 "owner": "grananqvist",
                 "repo": "Awesome-Quant-Machine-Learning-Trading",
-                "stars": 4157,
+                "stars": 4158,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -889,7 +889,7 @@
                 "open_issues": 19,
                 "owner": "xFFFFF",
                 "repo": "Gekko-Strategies",
-                "stars": 1447,
+                "stars": 1446,
                 "topics": [
                   "backtest-database",
                   "crypto",
@@ -925,7 +925,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:46:59.709Z",
+    "last_updated": "2026-11-28T22:15:46.508Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome curated list of resources, software and tools for crypto traders.",
